@@ -1,117 +1,498 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CHAMPION GYM | الشيخ زايد</title><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="CHAMPION GYM، جيم في الشيخ زايد. تقييم 4.6 من 188 تقييم على جوجل ماب.">
-<meta property="og:image" content="a/hero.webp">
-<meta name="theme-color" content="#0b0b0b">
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHAMPION GYM — الشيخ زايد، الإسماعيلية</title>
+<meta name="description" content="CHAMPION GYM في الشيخ زايد، الإسماعيلية. 4.6 من 188 تقييم على جوجل ماب. فاتح من 12 الضهر لـ 2 الصبح السبت للخميس.">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="icon" href="a/emblem.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;500;800;900&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ExerciseGym","name":"CHAMPION GYM","telephone":"+201224851903","address":{"@type":"PostalAddress","streetAddress":"الشيخ زايد، الإسماعيلية (كود الموقع J77Q+939)","addressLocality":"Ismailia","addressCountry":"EG"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.6","reviewCount":"188"}}</script>
-<style>:root{--bg:#0b0b0b;--bg2:#151515;--tx:#f5f5f0;--mut:#a3a39a;--ac:#c8ff2e;--acf:#0b0b0b;--ln:#ffffff1a;--ln2:#ffffff4d;--d:'Tajawal',sans-serif;--b:'Tajawal',sans-serif;--r-btn:4px}
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#0A0A0A;
+  --coal:#111111;
+  --coal2:#171717;
+  --yellow:#FFC61A;
+  --yellow-dim:#c99a10;
+  --paper:#F1EDE3;
+  --red:#8E3B32;
+  --green:#2E6B3E;
+  --muted:#9a948a;
+  --gutter:64px;
+  --railx:max(18px, calc((100vw - 1180px) / 2 + 6px));
+  --maxw:1180px;
+  --f-display:"Alexandria",system-ui,sans-serif;
+  --f-body:"IBM Plex Sans Arabic","Alexandria",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{overflow-x:clip; scroll-behavior:smooth}
+body{
+  margin:0; background:var(--black); color:var(--paper);
+  font-family:var(--f-body); font-size:17px; line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%; display:block}
+a{color:inherit}
+.wrap{max-width:var(--maxw); margin:0 auto; padding:0 24px}
 
-*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
-img{display:block;max-width:100%}
-a{color:inherit;text-decoration:none}
-:focus-visible{outline:2px solid var(--ac);outline-offset:4px}
-.wrap{max-width:1200px;margin:auto;padding:0 5vw}
-.lab{display:inline-block;font-size:.8rem;letter-spacing:.14em;font-weight:600;color:var(--ac);margin-bottom:14px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 32px;background:var(--ac);color:var(--acf);font-weight:700;border-radius:var(--r-btn,14px);transition:transform .2s,filter .2s;white-space:nowrap}
-.btn:hover{filter:brightness(1.1);transform:translateY(-2px)}
-.btn.o{background:none;color:var(--tx);box-shadow:inset 0 0 0 1.5px var(--ln2,#ffffff44)}
-.btn.o:hover{background:#ffffff10}
-.bar{display:none;position:fixed;bottom:0;inset-inline:0;z-index:50;background:var(--bar-bg,var(--bg));border-top:1px solid var(--ln,#0001);padding:10px 5vw calc(10px + env(safe-area-inset-bottom));gap:10px}
-.bar a{flex:1;text-align:center;padding:13px 0;border-radius:12px;font-weight:700}
-.bar a:first-child{background:var(--ac);color:var(--acf)}
-.bar a:last-child{box-shadow:inset 0 0 0 1.5px var(--ln2,#0003)}
-@media (max-width:760px){.bar{display:flex} nav ul{display:none}}
-.faq details{border:1px solid var(--ln,#0001);border-radius:14px;margin-bottom:10px;overflow:hidden}
-.faq summary{cursor:pointer;padding:18px 20px;font-weight:600;list-style:none}
-.faq summary::-webkit-details-marker{display:none}
-.faq details p{padding:0 20px 18px;opacity:.75}
-footer{padding:44px 5vw;border-top:1px solid var(--ln,#0001);font-size:.82rem;opacity:.6}
-footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+/* ---------- top bar ---------- */
+.bar{
+  position:fixed; inset-block-start:0; inset-inline:0; z-index:50;
+  display:flex; align-items:center; gap:14px;
+  padding:10px clamp(14px,3vw,28px);
+  background:rgba(10,10,10,.82); backdrop-filter:blur(10px);
+  border-block-end:1px solid rgba(255,198,26,.18);
+  transform:translateY(-110%); transition:transform .45s ease;
+}
+.bar.on{transform:none}
+.bar .mark{font-family:var(--f-display); font-weight:900; letter-spacing:.12em; font-size:14px}
+.bar .place{font-size:12px; color:var(--muted); margin-inline-start:2px}
+.bar .spacer{flex:1}
+.chip{
+  display:inline-flex; align-items:center; gap:7px;
+  font-size:12.5px; font-weight:600; line-height:1;
+  padding:8px 12px; border-radius:999px;
+  border:1px solid rgba(255,198,26,.35); color:var(--yellow);
+  background:rgba(255,198,26,.07); white-space:nowrap;
+}
+.chip .dot{width:7px;height:7px;border-radius:50%;background:var(--yellow);box-shadow:0 0 0 0 rgba(255,198,26,.6)}
+.chip.open .dot{background:#41c46a; animation:pulse 2.4s infinite}
+.chip.closed .dot{background:#c0564a}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(65,196,106,.55)}70%{box-shadow:0 0 0 9px rgba(65,196,106,0)}100%{box-shadow:0 0 0 0 rgba(65,196,106,0)}}
+.callbtn{
+  font-family:var(--f-display); font-weight:700; font-size:13px;
+  text-decoration:none; color:#0A0A0A; background:var(--yellow);
+  padding:9px 16px; border-radius:999px; white-space:nowrap;
+  transition:transform .25s ease, filter .25s ease;
+}
+.callbtn:hover{transform:translateY(-1px); filter:brightness(1.06)}
 
+/* ---------- hero ---------- */
+.hero{position:relative; min-height:100svh; display:flex; align-items:flex-end; overflow:clip}
+.hero img.bg{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 42%; transform:scale(1.06); animation:heroIn 1.6s .1s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes heroIn{to{transform:scale(1)}}
+.hero::after{
+  content:""; position:absolute; inset:0;
+  background:
+    linear-gradient(to top, rgba(10,10,10,.96) 0%, rgba(10,10,10,.55) 38%, rgba(10,10,10,.18) 66%, rgba(10,10,10,.42) 100%);
+}
+.hero .inner{position:relative; z-index:2; width:100%; max-width:var(--maxw); margin:0 auto; padding:0 24px 64px}
+.hero .emblem{width:56px; height:auto; margin-block-end:14px; opacity:.95; filter:drop-shadow(0 2px 10px rgba(0,0,0,.6))}
+.hero h1{
+  font-family:var(--f-display); font-weight:900; letter-spacing:.02em;
+  font-size:clamp(38px,9vw,104px); line-height:.95; margin:0 0 10px;
+  color:var(--paper); text-transform:uppercase;
+}
+.hero h1 span{color:var(--yellow)}
+.hero .lead{
+  font-size:clamp(17px,2.4vw,23px); font-weight:600; margin:0 0 16px;
+  max-width:26ch; line-height:1.5;
+}
+.hero .facts{display:flex; flex-wrap:wrap; gap:10px 18px; align-items:center; font-size:14px; color:#cfc9bd}
+.hero .facts b{color:var(--paper); font-weight:700}
+.hint{display:inline-flex; align-items:center; gap:8px; margin-block-start:22px; font-size:12.5px; color:var(--yellow); letter-spacing:.04em}
+.hint i{display:block; width:1px; height:26px; background:linear-gradient(to bottom,var(--yellow),transparent); animation:drop 1.8s infinite}
+@keyframes drop{0%{transform:translateY(-6px);opacity:0}40%{opacity:1}100%{transform:translateY(10px);opacity:0}}
 
-body{font-family:var(--b);background:var(--bg);color:var(--tx);line-height:1.8;font-size:17px}
-nav{position:absolute;inset-inline:0;top:0;z-index:20}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:88px}
-.logo{font-family:var(--d);font-weight:800;font-size:1.3rem;letter-spacing:.02em}
-nav ul{display:flex;gap:30px;list-style:none;padding:0;font-size:.85rem;font-weight:700;letter-spacing:.08em}nav ul a{opacity:.8}nav ul a:hover{color:var(--ac);opacity:1}
-.hero{position:relative;padding:150px 0 80px;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.35fr 1fr;gap:50px;align-items:end}
-.hero h1{font-family:var(--d);font-size:clamp(3.2rem,8.5vw,7rem);line-height:1.08;font-weight:800;margin:12px 0 22px}
-.hero h1 em{font-style:normal;color:var(--ac)}
-.hero p{color:var(--mut);max-width:44ch;margin-bottom:28px}
-.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
-.hero .ph{aspect-ratio:4/5;overflow:hidden;border:3px solid var(--ac)}
-.hero .ph img{width:100%;height:100%;object-fit:cover}
-.strip{border-block:3px solid var(--ac);padding:12px 0;overflow:hidden;white-space:nowrap;font-weight:800;font-size:1rem}
-.strip div{display:inline-block;animation:mq 22s linear infinite}
-.strip span{margin:0 18px;color:var(--ac)}
-@keyframes mq{to{transform:translateX(50%)}}
-html[dir=rtl] .strip div{animation-name:mqr}@keyframes mqr{to{transform:translateX(-50%)}}
-.sec{padding:clamp(64px,9vw,110px) 0}
-.sec h2{font-family:var(--d);font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.15;font-weight:800;margin-bottom:20px}
-.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:34px;border:1px solid var(--ln)}
-.plan{padding:34px 28px;border-inline-end:1px solid var(--ln);background:var(--bg2);transition:background .25s}
-.plan:last-child{border-inline-end:0}
-.plan:hover{background:color-mix(in srgb,var(--ac) 14%,var(--bg2))}
-.plan b{display:block;font-family:var(--d);font-size:1.5rem;font-weight:800;margin-bottom:8px;color:var(--ac)}
-.plan{color:var(--mut)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-.fr{overflow:hidden}.fr img{width:100%;height:100%;object-fit:cover;aspect-ratio:1}
-.sec p{color:var(--mut);margin-bottom:12px}
-.num{display:flex;gap:0;margin-top:34px;border:1px solid var(--ln)}
-.num div{flex:1;padding:20px;border-inline-end:1px solid var(--ln);text-align:center}
-.num div:last-child{border-inline-end:0}
-.num strong{display:block;font-family:var(--d);font-size:2.6rem;color:var(--ac);font-weight:800}
-.num span{font-size:.82rem;color:var(--mut)}
-.gal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:30px}
-.g{overflow:hidden}.g img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;filter:saturate(.85)}
-.g:hover img{filter:none}
-.faq{background:var(--bg2)}
-.faq details{border-radius:0}
-.visit{background:var(--ac);color:var(--acf)}
-.visit .lab{color:var(--acf)}
-.visit a.btn{background:var(--bg);color:var(--tx)}
-.visit a.btn.o{background:none;color:var(--acf);box-shadow:inset 0 0 0 2px var(--acf)}
-@media (max-width:900px){.hero .wrap,.two,.plans{grid-template-columns:1fr}.plan{border-inline-end:0;border-bottom:1px solid var(--ln)}.num{flex-direction:column}.num div{border-inline-end:0;border-bottom:1px solid var(--ln)}.gal-grid{grid-template-columns:1fr 1fr}}
+/* ---------- the line ---------- */
+.linewrap{position:relative}
+.linewrap::before{
+  content:""; position:absolute; inset-block:0; inset-inline-start:var(--railx);
+  width:3px; background:var(--yellow); opacity:.14;
+}
+#rail{position:absolute; inset-block:0; inset-inline-start:var(--railx); width:3px; z-index:3; pointer-events:none}
+#rail svg{display:block; width:3px; height:100%; overflow:visible}
+#rail .track{stroke:rgba(255,198,26,.16); stroke-width:3}
+#rail .draw{stroke:var(--yellow); stroke-width:3; stroke-linecap:round}
+#rail .ring{position:absolute; inset-inline-start:-16px; width:35px; height:35px; border-radius:50%; border:2px solid var(--yellow); background:#0A0A0A; transform:translateY(-50%); top:0; opacity:0; transition:opacity .3s; display:grid; place-items:center; box-shadow:0 0 0 6px rgba(10,10,10,.9)}
+#rail .ring img{width:23px; height:23px; object-fit:cover; border-radius:50%}
+@media (max-width:700px){:root{--gutter:34px;--railx:14px}#rail .ring{inset-inline-start:-13px;width:29px;height:29px}#rail .ring img{width:19px;height:19px}}
+
+section{position:relative; padding-inline-start:var(--gutter)}
+
+/* ---------- numbers ---------- */
+.nums{padding-block:clamp(48px,7vw,92px); border-block:1px solid rgba(255,255,255,.07)}
+.nums .grid{display:grid; grid-template-columns:repeat(4,1fr); gap:clamp(14px,3vw,34px)}
+.num{border-inline-start:2px solid rgba(255,198,26,.5); padding-inline-start:16px}
+.num b{display:block; font-family:var(--f-display); font-weight:800; font-size:clamp(34px,5.6vw,64px); line-height:1; color:var(--yellow); letter-spacing:-.01em}
+.num span{display:block; font-size:13.5px; color:#bdb7ab; margin-block-start:8px}
+@media (max-width:700px){.nums .grid{grid-template-columns:repeat(2,1fr); gap:26px 14px}}
+
+/* ---------- text blocks ---------- */
+.block{padding-block:clamp(56px,8vw,110px)}
+.kicker{font-family:var(--f-display); font-size:12px; font-weight:700; letter-spacing:.22em; color:var(--yellow); text-transform:uppercase; margin:0 0 14px}
+h2{font-family:var(--f-display); font-weight:800; font-size:clamp(26px,4.4vw,46px); line-height:1.25; margin:0 0 18px; letter-spacing:-.01em}
+p.big{font-size:clamp(16px,2vw,19px); color:#cfc9bd; margin:0; max-width:52ch}
+
+/* ---------- floor strip ---------- */
+.floor{position:relative; margin-block:0}
+.floor img{width:100%; height:clamp(240px,42vw,520px); object-fit:cover; object-position:50% 60%}
+.floor .cap{
+  position:absolute; inset-block-end:0; inset-inline:0; padding:18px 24px;
+  background:linear-gradient(to top, rgba(10,10,10,.92), transparent);
+  font-size:14px; color:#ded8cc;
+}
+.lanes{display:flex; height:10px}
+.lanes i{display:block; height:100%}
+.lanes .r{background:var(--red); flex:2}
+.lanes .g{background:var(--green); flex:1.1}
+.lanes .k{background:#222; flex:1.6}
+
+/* ---------- stations ---------- */
+.station{display:grid; grid-template-columns:1.05fr .95fr; gap:clamp(20px,4vw,54px); align-items:center; padding-block:clamp(22px,3vw,38px)}
+.station:nth-child(even) .pic{order:2}
+.station .pic{position:relative; overflow:clip; border-radius:2px}
+.station .pic img{width:100%; height:clamp(220px,28vw,360px); object-fit:cover; transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.station .pic:hover img{transform:scale(1.035)}
+.station .n{font-family:var(--f-display); font-weight:900; font-size:13px; letter-spacing:.2em; color:var(--yellow); margin:0 0 8px}
+.station h3{font-family:var(--f-display); font-weight:800; font-size:clamp(21px,3vw,31px); margin:0 0 10px}
+.station p{margin:0; color:#bdb7ab; font-size:15.5px; max-width:38ch}
+@media (max-width:780px){
+  .station{grid-template-columns:1fr}
+  .station:nth-child(even) .pic{order:0}
+}
+
+/* ---------- voices ---------- */
+.voices{background:var(--coal); border-block:1px solid rgba(255,255,255,.06)}
+.q{font-family:var(--f-display); font-weight:600; font-size:clamp(19px,2.9vw,29px); line-height:1.55; margin:0 0 10px; max-width:34ch}
+.q.ltr{direction:ltr; text-align:left; font-family:var(--f-body); font-weight:500}
+.q small{display:block; font-family:var(--f-body); font-size:12.5px; font-weight:400; color:var(--muted); margin-block-start:10px; letter-spacing:.02em}
+.qs{display:grid; grid-template-columns:1fr 1fr; gap:clamp(24px,4vw,52px); align-items:start}
+.qs .side{display:grid; gap:22px; align-content:start}
+.tags{display:flex; flex-wrap:wrap; gap:8px; margin-block-start:26px}
+.tags span{font-size:13px; padding:6px 12px; border:1px solid rgba(255,198,26,.3); border-radius:999px; color:#e6dfd0}
+@media (max-width:780px){.qs{grid-template-columns:1fr}}
+
+/* ---------- hours ---------- */
+.hours .table{border-block-start:1px solid rgba(255,255,255,.12); margin-block-start:22px}
+.hours .row{display:flex; justify-content:space-between; gap:16px; padding:14px 0; border-block-end:1px solid rgba(255,255,255,.09); font-size:15.5px}
+.hours .row b{font-weight:600; min-width:70px}
+.hours .row .t{font-family:var(--f-display); font-weight:600; letter-spacing:.02em; color:#ded8cc}
+.hours .row.today{color:var(--yellow)}
+.hours .row.today .t{color:var(--yellow)}
+.hours .row.today b::after{content:" · النهارده"; font-size:12px; font-weight:400; color:var(--yellow); letter-spacing:.04em}
+.note{font-size:12.5px; color:var(--muted); margin-block-start:18px}
+
+/* ---------- door ---------- */
+.door img{width:100%; height:clamp(220px,34vw,430px); object-fit:cover; object-position:50% 45%}
+.contact{display:grid; grid-template-columns:1.1fr .9fr; gap:clamp(22px,4vw,56px); align-items:start; padding-block:clamp(34px,5vw,64px)}
+.addr{font-size:clamp(16px,2vw,19px); line-height:1.7; margin:0 0 8px}
+.addr .ltr{direction:ltr; unicode-bidi:isolate; display:inline-block}
+.phone{font-family:var(--f-display); font-weight:800; font-size:clamp(26px,4vw,40px); color:var(--yellow); text-decoration:none; direction:ltr; display:inline-block; margin-block:6px 18px}
+.btns{display:flex; flex-wrap:wrap; gap:10px}
+.btn{display:inline-flex; align-items:center; gap:8px; text-decoration:none; font-size:14.5px; font-weight:600; padding:12px 18px; border-radius:999px; border:1px solid rgba(255,255,255,.2); transition:transform .25s ease, background .25s ease, color .25s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn.solid{background:var(--yellow); color:#0A0A0A; border-color:var(--yellow)}
+.btn.ghost:hover{background:rgba(255,255,255,.06)}
+@media (max-width:780px){.contact{grid-template-columns:1fr}}
+
+footer{padding:34px 0 96px; border-block-start:1px solid rgba(255,255,255,.08); color:var(--muted); font-size:12.5px; line-height:1.9}
+footer .wrap{display:flex; flex-wrap:wrap; gap:10px 26px; justify-content:space-between}
+footer b{color:#cfc9bd; font-weight:600}
+
+/* ---------- reveals ---------- */
+.rv{opacity:0; transform:translateY(18px); transition:opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1; transform:none}
+html.nojs .rv, html.reduced .rv{opacity:1; transform:none}
+
+@media (max-width:560px){
+  .bar{gap:8px;padding:8px 12px}
+  .bar .place{display:none}
+  .bar .mark{font-size:12px;letter-spacing:.06em;white-space:nowrap}
+  .bar .chip{font-size:11px;padding:7px 9px}
+  #chipHero{display:none}
+  .hero .inner{padding-bottom:46px}
+  .hero .lead{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important; transition:none!important}
+  .rv{opacity:1!important; transform:none!important}
+  html{scroll-behavior:auto}
+}
 </style>
-<script>if(!matchMedia("(prefers-reduced-motion:reduce)").matches)document.documentElement.classList.add("cin")</script>
-<link rel="stylesheet" href="a/cinema.css"></head><body>
-<div id="ld" style="--ld-bg:#c8ff2e;--ld-fg:#0b0b0b;--ld-ac:#0b0b0b;--ld-font:800 1rem 'Tajawal',sans-serif"><div class="t"><span>CHAMPION GYM</span></div><div class="l"><i></i></div></div>
-<div id="sp" style="--sp:#c8ff2e"></div>
+</head>
+<body>
 
-<nav><div class="wrap"><a class="logo" href="#top">CHAMPION GYM</a><ul><li><a href="#about">عن المكان</a></li><li><a href="#feat">الباقات</a></li><li><a href="#gal">صور</a></li><li><a href="#visit">العنوان</a></li></ul><a class="btn o" href="tel:+201224851903" style="min-height:48px;padding:0 24px">اتصل</a></div></nav>
-<header id="top" class="hero"><div class="wrap">
-<div><span class="lab">جيم · الشيخ زايد</span><h1>كن <em>البطل</em> بتاعك</h1><p>Champion Gym في الشيخ زايد. 4.6 من 188 تقييم على جوجل ماب. اتصل واسأل عن الاشتراك.</p>
-<div class="cta"><a class="btn" href="tel:+201224851903">اتصل واشترك</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=CHAMPION+GYM&query_place_id=ChIJ92nMWJNZ-BQRsFITO7PlM3Q" target="_blank" rel="noopener">الموقع على الخريطة</a></div></div>
-<div class="ph"><img src="a/hero.webp" alt="رجل بيرفع أوزان" fetchpriority="high"></div>
-</div></header>
-<div class="strip" aria-hidden="true"><div>جيم<span>✦</span>الشيخ زايد<span>✦</span>الإسماعيلية<span>✦</span>4.6 على جوجل<span>✦</span>جيم<span>✦</span>الشيخ زايد<span>✦</span>الإسماعيلية<span>✦</span>4.6 على جوجل<span>✦</span>جيم<span>✦</span>الشيخ زايد<span>✦</span>الإسماعيلية<span>✦</span>4.6 على جوجل<span>✦</span></div></div>
-<section id="feat" class="sec"><div class="wrap">
-<span class="lab">الاشتراكات والحجز</span><h2>باقات واضحة وحجز أونلاين</h2><p class="n">هنا هتتحط باقات الاشتراك بالأسعار وزر حجز حصة أو زيارة تجريبية. الباقات والأسعار الفعلية بتتضاف بعد ما الجيم يبعتها.</p>
-<div class="plans"><div class="plan"><b>شهري</b>باقة</div><div class="plan"><b>3 شهور</b>باقة</div><div class="plan"><b>سنوي</b>باقة</div></div>
-</div></section>
-<section id="about" class="sec"><div class="wrap two">
-<div class="fr"><img src="a/a.webp" alt="جيم" loading="lazy"></div>
-<div><span class="lab">عن المكان</span><h2>188 تقييم للجيم</h2>
-<p>جوجل ماب بيعرض Champion Gym كجيم بتقييم 4.6 من 5 بناءً على 188 تقييم.</p><p>الموقع في الشيخ زايد. الباقات والأسعار والمواعيد بتتسأل بالتليفون لحد ما تتضاف هنا.</p>
-<div class="num"><div><strong>4.6</strong><span>تقييم جوجل</span></div><div><strong>188</strong><span>تقييم</span></div></div></div>
-</div></section>
-<section id="gal" class="sec"><div class="wrap">
+<div class="bar" id="bar">
+  <span class="mark">CHAMPION GYM</span>
+  <span class="place">الشيخ زايد، الإسماعيلية</span>
+  <span class="spacer"></span>
+  <span class="chip" id="chipTop"><span class="dot"></span><span id="chipTopText">…</span></span>
+  <a class="callbtn" href="tel:+201224851903">اتصل</a>
+</div>
 
-<div class="gal-grid"><div class="g"><img src="a/b.webp" alt="جيم" loading="lazy"></div><div class="g"><img src="a/c.webp" alt="جيم" loading="lazy"></div><div class="g"><img src="a/d.webp" alt="جيم" loading="lazy"></div><div class="g"><img src="a/e.webp" alt="جيم" loading="lazy"></div></div>
-</div></section>
-<section class="sec faq"><div class="wrap">
-<h2>أسئلة</h2>
-<details><summary>فين الجيم؟</summary><p>الشيخ زايد، الإسماعيلية. زر الخريطة بيفتح الموقع.</p></details><details><summary>الاشتراك كام؟</summary><p>النسخة دي تجريبية ومفيهاش أسعار. اتصل واسأل.</p></details><details><summary>في مواعيد للسيدات؟</summary><p>اسأل الجيم بالتليفون.</p></details>
-</div></section>
-<section id="visit" class="sec visit"><div class="wrap">
-<span class="lab">العنوان والتواصل</span><h2>تعالى ابدأ</h2>
-<a class="phone" href="tel:+201224851903">01224851903</a><address>الشيخ زايد، الإسماعيلية (كود الموقع J77Q+939)</address><div class="cta"><a class="btn" href="tel:+201224851903">اتصل واشترك</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=CHAMPION+GYM&query_place_id=ChIJ92nMWJNZ-BQRsFITO7PlM3Q" target="_blank" rel="noopener">افتح الخريطة</a></div></div>
-</div></section>
-<footer><div class="wrap"><span>معاينة تجريبية غير رسمية. البيانات من صفحة المكان على جوجل ماب.</span><span>الصور توضيحية من Pexels وليست صور المكان.</span></div></footer>
-<div class="bar"><a href="tel:+201224851903">اتصل</a><a href="https://www.google.com/maps/search/?api=1&query=CHAMPION+GYM&query_place_id=ChIJ92nMWJNZ-BQRsFITO7PlM3Q" target="_blank" rel="noopener">الخريطة</a></div>
-<script>window.CINEMA={"rise":[".num div",".step",".g",".faq details",".card",".fr",".stat",".plan",".menu-cat",".panel"],"split":[{"s":"h1","hero":true}]}</script><script src="a/cinema.js"></script></body></html>
+<header class="hero">
+  <img class="bg" src="a/hero.webp" alt="صالة CHAMPION GYM من الداخل: أجهزة على الجنبين وأرضية مطاطية بخطوط حمرا وخضرا" fetchpriority="high">
+  <div class="inner">
+    <img class="emblem" src="a/emblem.webp" alt="شعار CHAMPION GYM">
+    <h1>CHAMPION <span>GYM</span></h1>
+    <p class="lead">الجيم اللي فاتح لحد ٢ الصبح.</p>
+    <div class="facts">
+      <span><b>4.6</b> من <b>188</b> تقييم على جوجل ماب</span>
+      <span class="sep">·</span>
+      <span>السبت–الخميس <b>12 الضهر – 2 الصبح</b></span>
+    </div>
+    <span class="chip" id="chipHero" style="margin-block-start:18px"><span class="dot"></span><span id="chipHeroText">…</span></span>
+    <div><span class="hint"><i></i> انزل على الخط</span></div>
+  </div>
+</header>
+
+<div class="linewrap">
+  <div id="rail" aria-hidden="true"><svg viewBox="0 0 3 100" preserveAspectRatio="none"><line class="track" x1="1.5" y1="0" x2="1.5" y2="100"/><line class="draw" id="draw" x1="1.5" y1="0" x2="1.5" y2="100"/></svg><span class="ring" id="ring"><img src="a/emblem.webp" alt=""></span></div>
+
+  <section class="nums">
+    <div class="wrap">
+      <div class="grid">
+        <div class="num rv"><b data-count="4.6" data-dec="1">4.6</b><span>تقييم جوجل ماب</span></div>
+        <div class="num rv"><b data-count="188">188</b><span>تقييم</span></div>
+        <div class="num rv"><b data-count="14">14</b><span>ساعة في اليوم، السبت–الخميس</span></div>
+        <div class="num rv"><b data-count="2">2</b><span>الصبح، آخر ميعاد</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="lanes" aria-hidden="true"><i class="r"></i><i class="g"></i><i class="k"></i><i class="r"></i><i class="g"></i><i class="k"></i></div>
+  <section class="floor">
+    <img src="a/lane.webp" alt="أرضية الجيم المطاطية بخطوط حمرا وخضرا" loading="lazy">
+    <div class="cap">الأرضية: مطاط بلونين، والأجهزة على الجنبين.</div>
+  </section>
+  <div class="lanes" aria-hidden="true"><i class="k"></i><i class="r"></i><i class="g"></i><i class="k"></i><i class="r"></i><i class="g"></i></div>
+
+  <section class="block">
+    <div class="wrap">
+      <p class="kicker rv">الأرضية</p>
+      <h2 class="rv">خطوط على الأرض، ومرايات على الحيطة.</h2>
+      <p class="big rv">دي أرضية الجيم زي ما هي في الصور: مطاط بخطوط حمرا وخضرا، ومرايات على الحيطة، وأجهزة واقفة على الجنبين. الخط الأصفر اللي ماشي في الصفحة دي هو خط واحد بيمشي معاك لآخر الصفحة.</p>
+    </div>
+  </section>
+
+  <section class="block" style="padding-block-start:0">
+    <div class="wrap">
+      <p class="kicker rv">محطات على الخط</p>
+
+      <div class="station rv">
+        <div class="pic"><img src="a/sign.webp" alt="لافتة NO PAIN NO GAIN على حيطة الجيم" loading="lazy"></div>
+        <div>
+          <p class="n">01 — الحيطة</p>
+          <h3>مكتوب على الحيطة</h3>
+          <p>على الحيطة جوه مكتوب NO PAIN NO GAIN، وتحته أجهزة الصالة. دي صورة من جوّه، مش تصميم.</p>
+        </div>
+      </div>
+
+      <div class="station rv">
+        <div class="pic"><img src="a/m1.webp" alt="جهاز بوزن أصفر وأسود في صالة الجيم" loading="lazy"></div>
+        <div>
+          <p class="n">02 — الأجهزة</p>
+          <h3>أجهزة بوزن، صف جنب صف</h3>
+          <p>أجهزة المقاومة في الصالة لونها أصفر وأسود، وواقفة على الحيطة على جنبين.</p>
+        </div>
+      </div>
+
+      <div class="station rv">
+        <div class="pic"><img src="a/m2.webp" alt="جهاز ضغط صدر على النجيل الصناعي" loading="lazy"></div>
+        <div>
+          <p class="n">03 — النجيل</p>
+          <h3>الجزء اللي على النجيل الصناعي</h3>
+          <p>في جزء من الصالة على نجيل صناعي أخضر، وفيه جهاز واقف عليه. الصورة من جوّه الجيم.</p>
+        </div>
+      </div>
+
+      <div class="station rv">
+        <div class="pic"><img src="a/hall.webp" alt="صالة الجيم من الداخل بجهاز Cybex وأرضية سودا" loading="lazy"></div>
+        <div>
+          <p class="n">04 — الصالة</p>
+          <h3>الصالة من جوّه</h3>
+          <p>الصالة واسعة، فيها جهاز Cybex وأجهزة تانية، وأرضية مطاط سودا.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="voices block">
+    <div class="wrap">
+      <p class="kicker rv">الناس</p>
+      <h2 class="rv">188 واحد قيّموه، وده اللي كتبوه.</h2>
+      <div class="qs">
+        <div class="side">
+          <blockquote class="q ltr rv" dir="ltr">“One of the cleanest gyms here in Ismailia and it's totally worth the money. The staff is really respectful.”<small>تقييم على جوجل ماب</small></blockquote>
+          <blockquote class="q ltr rv" dir="ltr">“Best gym and the best coach ever.”<small>تقييم على جوجل ماب</small></blockquote>
+        </div>
+        <div class="side">
+          <blockquote class="q ltr rv" dir="ltr">“The best gym in Ismailia.”<small>تقييم على جوجل ماب</small></blockquote>
+          <blockquote class="q ltr rv" dir="ltr">“It's one of the best gyms ever.”<small>تقييم على جوجل ماب</small></blockquote>
+        </div>
+      </div>
+      <div class="tags rv">
+        <span>نضافة</span><span>جيم محترم</span><span>مساحة كبيرة</span><span>مدربين متخصصين</span><span>كابتن بيهتم</span><span>منظم</span><span>تستاهل الفلوس</span><span>اهتمام</span>
+      </div>
+      <p class="note">دي الكلمات اللي جوجل ماب بيقول إن الزباين بيكرروها في التقييمات، وعدد المرات جانبها على الماب.</p>
+    </div>
+  </section>
+
+  <section class="block hours">
+    <div class="wrap">
+      <p class="kicker rv">المواعيد</p>
+      <h2 class="rv">فاتح لحد 2 الصبح.</h2>
+      <div class="table" id="hoursTable">
+        <div class="row" data-day="6"><b>السبت</b><span class="t">12 الضهر – 2 الصبح</span></div>
+        <div class="row" data-day="0"><b>الحد</b><span class="t">12 الضهر – 2 الصبح</span></div>
+        <div class="row" data-day="1"><b>الاتنين</b><span class="t">12 الضهر – 2 الصبح</span></div>
+        <div class="row" data-day="2"><b>التلات</b><span class="t">12 الضهر – 2 الصبح</span></div>
+        <div class="row" data-day="3"><b>الأربع</b><span class="t">12 الضهر – 2 الصبح</span></div>
+        <div class="row" data-day="4"><b>الخميس</b><span class="t">12 الضهر – 2 الصبح</span></div>
+        <div class="row" data-day="5"><b>الجمعة</b><span class="t">2 العصر – 9 بالليل</span></div>
+      </div>
+      <p class="note rv">المواعيد من صفحة الجيم على جوجل ماب. اتأكد بالتليفون قبل ما تروح، خصوصاً في الأعياد.</p>
+    </div>
+  </section>
+
+  <section class="door">
+    <img src="a/door.webp" alt="واجهة CHAMPION GYM من الشارع واللافتة الصفرا" loading="lazy">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <p class="kicker rv">الباب</p>
+          <h2 class="rv">العنوان والتليفون</h2>
+          <p class="addr rv">الشيخ زايد، الإسماعيلية<br><span class="ltr">J77Q+939</span> — شارع بدون اسم</p>
+          <a class="phone rv" href="tel:+201224851903">01224851903</a>
+          <div class="btns rv">
+            <a class="btn solid" href="tel:+201224851903">اتصل</a>
+            <a class="btn ghost" href="https://wa.me/201224851903" target="_blank" rel="noopener">واتساب</a>
+            <a class="btn ghost" href="https://www.google.com/maps/place/CHAMPION+GYM/@30.6134041,32.2877195,17z/data=!3m1!4b1!4m6!3m5!1s0x14f8599358cc69f7:0x7433e5b33b1352b0!8m2!3d30.6134041!4d32.2877195!16s%2Fg%2F11h12hl21f" target="_blank" rel="noopener">افتح على جوجل ماب</a>
+          </div>
+        </div>
+        <div class="rv">
+          <p class="note" style="margin:0">مفيش أسعار ولا باقات على الصفحة دي، لأن الجيم مش ناشرها على الماب. لو عايز تعرف الاشتراك، التليفون أسرع حاجة.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span><b>ديمو غير رسمي</b> — الصفحة دي معمولة كعرض تصميم، ومش تابعة لـ CHAMPION GYM.</span>
+    <span>الصور من صور الزباين على جوجل ماب · البيانات من صفحة الجيم على جوجل ماب، 28 نوفمبر 2026</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var d=document.documentElement;
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce) d.classList.add('reduced');
+
+  /* ---- hours ---- */
+  // 0=Sun .. 6=Sat ; open windows in minutes from midnight of that day
+  var WIN={0:[720,1560],1:[720,1560],2:[720,1560],3:[720,1560],4:[720,1560],5:[840,1260],6:[720,1560]};
+  function cairoNow(){
+    try{
+      var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Cairo',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+      var o={}; p.forEach(function(x){o[x.type]=x.value});
+      var map={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+      var h=parseInt(o.hour,10)%24, m=parseInt(o.minute,10);
+      return {day:map[o.weekday], min:h*60+m};
+    }catch(e){
+      var n=new Date(); return {day:n.getDay(), min:n.getHours()*60+n.getMinutes()};
+    }
+  }
+  function isOpen(day,min){
+    // tail of previous day's session (after midnight)
+    if(min<120){ var pd=(day+6)%7; var w=WIN[pd]; return w && w[1]>1440; }
+    var w=WIN[day]; return !!w && min>=w[0] && min<Math.min(w[1],1440);
+  }
+  function label(mins){
+    var m=((mins%1440)+1440)%1440, h=Math.floor(m/60), mm=m%60;
+    var h12=h%12; if(h12===0)h12=12;
+    var part = (h>=4&&h<12)?'الصبح':(h>=12&&h<16)?'الضهر':(h>=16&&h<19)?'العصر':(h>=19&&h<24)?'بالليل':'بعد نص الليل';
+    return h12 + (mm? ':'+(mm<10?'0'+mm:mm) : '') + ' ' + part;
+  }
+  function nextOpen(day,min){
+    var nowAbs=day*1440+min, best=null;
+    for(var k=0;k<8;k++){
+      var dd=(day+k)%7, w=WIN[dd]; if(!w) continue;
+      var start=(day+k)*1440+w[0];
+      if(start>nowAbs && (!best || start<best.abs)) best={abs:start,day:dd,min:w[0]};
+    }
+    return best;
+  }
+  function renderStatus(){
+    var n=cairoNow(), open=isOpen(n.day,n.min), txt;
+    if(open){
+      var w=WIN[n.day]; var close = (n.min<120)?120:Math.min(w[1],1440);
+      txt='فاتح دلوقتي · لحد '+(close>=1440?'2 الصبح':label(close));
+    } else {
+      var nx=nextOpen(n.day,n.min);
+      txt = nx ? ('مقفول دلوقتي · بيفتح '+label(nx.min)+(nx.day===n.day?'':' بكرة')) : 'مقفول دلوقتي';
+    }
+    ['chipTop','chipHero'].forEach(function(id){
+      var c=document.getElementById(id); if(!c) return;
+      c.classList.toggle('open',open); c.classList.toggle('closed',!open);
+    });
+    var a=document.getElementById('chipTopText'), b=document.getElementById('chipHeroText');
+    if(a)a.textContent=txt; if(b)b.textContent=txt;
+    var rows=document.querySelectorAll('#hoursTable .row');
+    for(var i=0;i<rows.length;i++){ rows[i].classList.toggle('today', +rows[i].dataset.day===n.day); }
+  }
+  renderStatus(); setInterval(renderStatus,60000);
+
+  /* ---- reveals ---- */
+  var rvs=[].slice.call(document.querySelectorAll('.rv'));
+  if(!('IntersectionObserver' in window) || reduce){ rvs.forEach(function(e){e.classList.add('in')}); }
+  else{
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+    },{rootMargin:'0px 0px -12% 0px', threshold:.12});
+    rvs.forEach(function(e){io.observe(e)});
+  }
+
+  /* ---- counters ---- */
+  function countUp(el){
+    var target=parseFloat(el.dataset.count), dec=+(el.dataset.dec||0), t0=null, dur=1100;
+    function step(t){
+      if(!t0)t0=t; var p=Math.min(1,(t-t0)/dur), e=1-Math.pow(1-p,3), v=target*e;
+      el.textContent = dec? v.toFixed(dec) : Math.round(v);
+      if(p<1) requestAnimationFrame(step); else el.textContent = dec? target.toFixed(dec) : target;
+    }
+    requestAnimationFrame(step);
+  }
+  var nums=[].slice.call(document.querySelectorAll('[data-count]'));
+  if(!reduce && 'IntersectionObserver' in window){
+    var io2=new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ countUp(e.target); io2.unobserve(e.target);} });
+    },{threshold:.6});
+    nums.forEach(function(e){io2.observe(e)});
+  }
+
+  /* ---- the line ---- */
+  var wrap=document.querySelector('.linewrap'), draw=document.getElementById('draw'), ring=document.getElementById('ring'), bar=document.getElementById('bar');
+  function onScroll(){
+    var r=wrap.getBoundingClientRect(), vh=window.innerHeight;
+    var total=r.height, passed=Math.max(0, Math.min(total, vh*0.55 - r.top));
+    var p=total? passed/total : 0;
+    if(draw){
+      var len=draw.getTotalLength ? draw.getTotalLength() : 100;
+      draw.style.strokeDasharray=len; draw.style.strokeDashoffset= len*(1-p);
+    }
+    if(ring){ ring.style.top=(p*100)+'%'; ring.style.opacity = p>0.005?1:0; }
+    if(bar){ bar.classList.toggle('on', window.scrollY > window.innerHeight*0.7); }
+  }
+  if(!reduce){
+    var ticking=false;
+    window.addEventListener('scroll',function(){
+      if(!ticking){ ticking=true; requestAnimationFrame(function(){ onScroll(); ticking=false; }); }
+    },{passive:true});
+    window.addEventListener('resize',onScroll);
+    onScroll();
+  } else {
+    if(draw){draw.style.strokeDasharray='none';draw.style.strokeDashoffset='0';}
+    if(ring){ring.style.opacity=0;}
+    window.addEventListener('scroll',function(){ if(bar) bar.classList.toggle('on', window.scrollY>200); },{passive:true});
+  }
+})();
+</script>
+</body>
+</html>
